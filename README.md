@@ -1,6 +1,18 @@
-# Student outcomes · ISE 291
+# Student score classification · ISE 291
 
-Explore subject scores, visualize their first two principal components and compare a decision tree, random forest and Gaussian Naive Bayes for predicting three math score bands.
+Our team explored seven subject scores across 2,000 student records. The [notebook](analysis.ipynb) uses principal component analysis to visualize relationships among subjects, then compares three classifiers on a separate task of predicting a student's math score band.
+
+## Results from the adapted notebook
+
+The model uses three math score bands. The predictors exclude the math score itself and personal identifiers. All three classifiers used the same 80/20 split, with 400 records reserved for testing.
+
+| Classifier | Test accuracy |
+| --- | ---: |
+| Gaussian Naive Bayes | 67.50% |
+| Random forest | 66.75% |
+| Decision tree | 66.50% |
+
+Only four correct predictions separated the highest and lowest scores on this split. Repeated splits would help establish whether the ranking holds. These figures come from the adapted notebook run, which uses the single supplied dataset.
 
 ## Run
 
